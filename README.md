@@ -1,4 +1,9 @@
-## Hi there 👋
+## About Me:
+ Hello👋 I'm Yousha, a second year student at the department of Civil Engineering,<a href="https://www.buet.ac.bd/"> Bangladesh University of Engineering & Technology</a>. 
+- 🔭 I'm Interested in applying my engineering background to machine learning and artificial intelligence projects.
+- 🌱Apart form my academics, I'm currently working voluntarily at a library project for underprivileged children at <a href="https://www.agami.org/">Agami Foundation</a>. 
+- 📫 How to reach me:  [Yousha ifti](https://www.linkedin.com/in/yousha-ifti-863404332?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+ 
 
 <!--
 **Yousha-ifti/Yousha-ifti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
